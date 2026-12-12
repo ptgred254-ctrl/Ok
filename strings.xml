@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Plus One</string>
+    <string name="title_activity_main">Plus One</string>
+    <string name="package_name">com.dulinhkho.v10</string>
+    <string name="custom_url_scheme">com.dulinhkho.v10</string>
+</resources>
